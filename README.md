@@ -221,8 +221,6 @@ We welcome contributions of relevant papers, official implementations, datasets,
 
 The repository's curation files and supporting scripts are released under the [MIT license](./LICENSE). The survey manuscript, its figures, and linked papers, datasets, and software retain their respective authors' rights and licenses.
 
-The repository layout and resource-list format are adapted from [OpenDriveLab/End-to-end-Autonomous-Driving](https://github.com/OpenDriveLab/End-to-end-Autonomous-Driving). We thank its authors for the open research-resource template.
-
 <p align="right">(<a href="#top">back to top</a>)</p>
 
 ## Contact
