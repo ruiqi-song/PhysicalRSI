@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="7b22c8d3-e3bb-437c-90bc-efabb3fae14e" name="Changes" comment="update version-0.2">
+    <list default="true" id="7b22c8d3-e3bb-437c-90bc-efabb3fae14e" name="Changes" comment="update version-2026-12-30">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -50,7 +50,7 @@
       <option name="presentableId" value="Default" />
       <updated>1796889901991</updated>
       <workItem from="1796889903412" duration="3944000" />
-      <workItem from="1797820285212" duration="579000" />
+      <workItem from="1797820285212" duration="1562000" />
     </task>
     <task id="LOCAL-00001" summary="update version-0">
       <created>1796894276187</created>
@@ -73,7 +73,14 @@
       <option name="project" value="LOCAL" />
       <updated>1796919012444</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="update version-2026-12-30">
+      <created>1798623392182</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1798623392182</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -93,6 +100,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="update version-0" />
     <MESSAGE value="update version-0.2" />
-    <option name="LAST_COMMIT_MESSAGE" value="update version-0.2" />
+    <MESSAGE value="update version-2026-12-30" />
+    <option name="LAST_COMMIT_MESSAGE" value="update version-2026-12-30" />
   </component>
 </project>
