@@ -20,13 +20,13 @@
 
 ## At a Glance
 
-### Figure 1. A Framework for Agentic Robotic Manipulation <sup>[PDF](docs/overview.pdf)</sup>
+### A Framework for Agentic Robotic Manipulation <sup>[PDF](docs/overview.pdf)</sup>
 
 How does a robot learn from the tasks it performs? Execution feedback reveals gaps in the robot’s capabilities. Agents can use this feedback to generate simulation tasks and select training data. Learning from these experiences can improve skills and policies. Recursive self-improvement goes one step further by revising the procedures that guide future learning.
 
 [![Figure 1. Survey framework for agentic robotic manipulation](assets/overview.png)](docs/overview.pdf)
 
-### Figure 2. Technical Roadmap <sup>[PDF](docs/roadmap.pdf)</sup>
+### Technical Roadmap <sup>[PDF](docs/roadmap.pdf)</sup>
 
 The roadmap traces two lines of research in robotic manipulation. Vision–language–action models (VLAs) translate observations and instructions into actions. World–action models (WAMs) also predict how the environment will respond. Reading from left to right, the figure shows how agents use these capabilities to plan tasks, monitor execution, and learn from feedback.
 
