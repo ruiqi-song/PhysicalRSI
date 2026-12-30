@@ -81,6 +81,15 @@ def entry(p, numbered=False):
 def dated(ids):
     return sorted((items[i] for i in ids), key=lambda p:(p['date'],-p['id']),reverse=True)
 
+def walk_sections(nodes, depth=0):
+    for node in nodes:
+        yield node, depth
+        for child in node.get('sections', []):
+            if child['source_section'] == node['source_section'] and 'refs' in child:
+                yield child, depth
+            else:
+                yield from walk_sections([child], depth + 1)
+
 def validate():
     require(len(items)==len(records),'Duplicate catalog ID')
     require(len({p['paper_url'] for p in records})==len(records),'Duplicate source URL')
@@ -88,12 +97,12 @@ def validate():
     require(total == sum(p['source_ref'] is not None for p in records),'Duplicate PDF number')
     require(len({p['bibtex_key'] for p in cited.values()}) == total,'Duplicate citation key')
     assigned = set()
-    for g in groups:
-        key = g['source_section']
-        for part in g['sections']:
-            s, ids = part['source_section'],part['refs']
+    for part, depth in walk_sections(groups):
+        key = part['source_section']
+        require(key=='online' or sections[key]==part['title'], f'Wrong section title: {key}')
+        if 'refs' in part:
+            s, ids = key, part['refs']
             require(ids and len(set(ids))==len(ids),f'Empty subsection or duplicate in {s}')
-            require(s=='online' or sections[s]==part['title'],f'Wrong section title: {s}')
             for i in ids:
                 p = items[i]
                 require((key=='online')==(p['kind']!='Paper'),f'Wrong source type for {i}')
@@ -117,7 +126,18 @@ def validate():
 def topic_link(part, direct=False):
     k=part['source_section']
     target = topic_path(k) if direct else '#' + anchor(k)
-    return f"[{part['title']}]({target})"
+    title = 'Benchmarks' if direct and k == '6.1' else part['title']
+    return f"[{title}]({target})"
+
+def outline(nodes, direct=False):
+    lines = []
+    seen = set()
+    for node, depth in walk_sections(nodes):
+        key = node['source_section']
+        if key not in seen:
+            lines.append('  ' * depth + '- ' + topic_link(node, direct))
+            seen.add(key)
+    return '\n'.join(lines)
 
 def homepage():
     text = (ROOT / 'README.md').read_text(encoding='utf-8')
@@ -128,16 +148,11 @@ def homepage():
     _, after = rest.split(stop)
     summary = (f'[All papers](./papers.md) · [Survey references ({total})](./reference-index.md) · '
                '[Technical blogs, news and releases](./papers.md#online)')
-    lines = []
-    for group in groups:
-        lines.append('- ' + topic_link(group, direct=True))
-        for part in group['sections']:
-            if part['source_section'] != group['source_section']:
-                lines.append('  - ' + topic_link(part, direct=True))
+    listing = outline(groups, direct=True)
     for t, stem in table_files.items():
         for folder, ext in [('assets','png'),('docs','pdf')]:
             require((ROOT / folder / f'{stem}.{ext}').is_file(), f'Missing Table {t} {ext}')
-    return before + start + '\n' + summary + '\n\n' + '\n'.join(lines) + '\n\n' + BACK + '\n\n' + stop + after
+    return before + start + '\n' + summary + '\n\n' + listing + '\n\n' + BACK + '\n\n' + stop + after
 
 def catalog(topic=None):
     selected = [g for g in groups if topic is None or g['source_section']==topic]
@@ -153,14 +168,7 @@ def catalog(topic=None):
     else:
         out.extend(['# Paper Collection',
                     '[Home](README.md#paper-collection) · [Survey PDF](docs/survey.pdf) · [Reference Index](reference-index.md) · [Online sources](#online)'])
-    toc=[]
-    for g in selected:
-        if not topic:
-            toc.append('- ' + topic_link(g))
-        for part in g['sections']:
-            if part['source_section']!=g['source_section']:
-                toc.append(('- ' if topic else '  - ') + topic_link(part))
-    out.append('\n'.join(toc))
+    out.append(outline(group['sections'] if topic else selected))
     for g in selected:
         key=g['source_section']
         if not topic:
@@ -168,12 +176,14 @@ def catalog(topic=None):
             if key in topic_tables:
                 t=topic_tables[key]
                 out.append(f"[Table {t}]({topic_path(key)}) · [PDF](docs/{table_files[t]}.pdf)")
-        for part in g['sections']:
+        for part, depth in walk_sections(g['sections']):
             sub=part['source_section']
             if sub!=key:
-                level='##' if topic else '###'
+                level = '#' * ((2 if topic else 3) + depth)
                 pre={'5.2':'R1 · ','5.3':'R2 · ','5.4':'R3 · '}.get(sub,'')
                 out.extend([f'<a id="{anchor(sub)}"></a>',f"{level} {pre}{part['title']}"])
+            if 'refs' not in part:
+                continue
             out.extend('- ' + entry(p) for p in dated(part['refs']))
             if topic:
                 out.append(BACK)
@@ -187,7 +197,7 @@ def index():
          '[Home](README.md) · [Survey PDF](docs/survey.pdf) · [Paper Collection](papers.md)']
     starts=range(1,total+1,40)
     out.append(' · '.join(f'[{a}–{min(a+39,total)}](#ref-{a})' for a in starts))
-    by_sec={s['source_section'] for g in groups for s in g['sections']}
+    by_sec={node['source_section'] for node, _ in walk_sections(groups) if 'refs' in node}
     for a in starts:
         out.append(f'## References {a}–{min(a+39,total)}')
         for n in range(a,min(a+40,total+1)):

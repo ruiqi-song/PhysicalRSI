@@ -25,15 +25,16 @@
   - [Scene Generation](#sec-3-2)
   - [Task Generation](#sec-3-3)
   - [Environment Generation](#sec-3-4)
-- [Policy Learning and Adaptation](#sec-4-1)
-  - [Policy Post-Training](#sec-4-1-1)
-  - [Test-Time Training and Adaptation](#sec-4-1-2)
-- [Memory, Skill, and Program Learning](#sec-4-2)
-  - [Experience Memory and Knowledge Consolidation](#sec-4-2-1)
-  - [Skill Acquisition and Program Learning](#sec-4-2-2)
-- [Continual and Lifelong Robot Learning](#sec-4-3)
-  - [Continual Reinforcement Learning](#sec-4-3-1)
-  - [Capability Retention and Cross-Task Transfer](#sec-4-3-2)
+- [Learning and Adaptation Policies](#sec-4)
+  - [Policy Learning and Adaptation](#sec-4-1)
+    - [Policy Post-Training](#sec-4-1-1)
+    - [Test-Time Training and Adaptation](#sec-4-1-2)
+  - [Memory, Skill, and Program Learning](#sec-4-2)
+    - [Experience Memory and Knowledge Consolidation](#sec-4-2-1)
+    - [Skill Acquisition and Program Learning](#sec-4-2-2)
+  - [Continual and Lifelong Robot Learning](#sec-4-3)
+    - [Continual Reinforcement Learning](#sec-4-3-1)
+    - [Capability Retention and Cross-Task Transfer](#sec-4-3-2)
 - [Toward Recursive Self-Improvement](#sec-5)
   - [A Unified Framework for Self-Improvement](#sec-5-1)
   - [Evolution of Embodied Capabilities](#sec-5-2)
@@ -433,13 +434,17 @@
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
+<a id="sec-4"></a>
+
+## Learning and Adaptation Policies
+
 <a id="sec-4-1"></a>
 
-## Policy Learning and Adaptation
+### Policy Learning and Adaptation
 
 <a id="sec-4-1-1"></a>
 
-### Policy Post-Training
+#### Policy Post-Training
 
 - SmoothRL: Online Reinforcement Learning During Asynchronous Execution [[arXiv2026]](https://arxiv.org/abs/2608.29768 "2026-08-30") <sup><a href="reference-index.md#ref-146">[146]</a></sup>
 
@@ -481,7 +486,7 @@
 
 <a id="sec-4-1-2"></a>
 
-### Test-Time Training and Adaptation
+#### Test-Time Training and Adaptation
 
 - VANE: Reliable Test-Time Training for Vision-Language-Action Models via Future Visual Representation Prediction [[arXiv2026]](https://arxiv.org/abs/2608.09448 "2026-08-10") [[Code]](https://github.com/MindVLA-Team/VANE) [![GitHub stars](https://img.shields.io/github/stars/MindVLA-Team/VANE.svg?style=social&label=Star)](https://github.com/MindVLA-Team/VANE) [[Project]](https://mindvla-team.github.io/VANE/) <sup><a href="reference-index.md#ref-154">[154]</a></sup>
 
@@ -493,15 +498,13 @@
 
 - EVOLVE-VLA: Test-Time Training from Environment Feedback for Vision-Language-Action Models [[arXiv2025]](https://arxiv.org/abs/2512.14666 "2025-12-16") <sup><a href="reference-index.md#ref-151">[151]</a></sup>
 
-<p align="right">(<a href="#top">back to top</a>)</p>
-
 <a id="sec-4-2"></a>
 
-## Memory, Skill, and Program Learning
+### Memory, Skill, and Program Learning
 
 <a id="sec-4-2-1"></a>
 
-### Experience Memory and Knowledge Consolidation
+#### Experience Memory and Knowledge Consolidation
 
 - PhyAgentOS: A Self-Evolving Operating System for Embodied Agents with Decoupled Cognitive Planning and Physical Execution [[arXiv2026]](https://arxiv.org/abs/2607.16636 "2026-07-18") [[Code]](https://github.com/PhyAgentOS/PhyAgentOS-core) [![GitHub stars](https://img.shields.io/github/stars/PhyAgentOS/PhyAgentOS-core.svg?style=social&label=Star)](https://github.com/PhyAgentOS/PhyAgentOS-core) <sup><a href="reference-index.md#ref-7">[7]</a></sup>
 
@@ -515,7 +518,7 @@
 
 <a id="sec-4-2-2"></a>
 
-### Skill Acquisition and Program Learning
+#### Skill Acquisition and Program Learning
 
 - Explore, Execute, Evolve: A Skill Acquisition and Reuse Loop for Embodied Agents (RoboSkill) [[arXiv2026]](https://arxiv.org/abs/2609.37810 "2026-09-29") <sup><a href="reference-index.md#ref-165">[165]</a></sup>
 
@@ -539,15 +542,13 @@
 
 - Code as Policies: Language Model Programs for Embodied Control [[ICRA2023]](https://arxiv.org/abs/2209.07753 "2022-09-16") [[Project]](https://code-as-policies.github.io/) <sup><a href="reference-index.md#ref-79">[79]</a></sup>
 
-<p align="right">(<a href="#top">back to top</a>)</p>
-
 <a id="sec-4-3"></a>
 
-## Continual and Lifelong Robot Learning
+### Continual and Lifelong Robot Learning
 
 <a id="sec-4-3-1"></a>
 
-### Continual Reinforcement Learning
+#### Continual Reinforcement Learning
 
 - Towards Long-Lived Robots: Continual Learning VLA Models via Reinforcement Fine-Tuning [[arXiv2026]](https://arxiv.org/abs/2602.10503 "2026-02-11") [[Project]](https://yuan-liu-lifelong-rft.github.io/) <sup><a href="reference-index.md#ref-170">[170]</a></sup>
 
@@ -557,7 +558,7 @@
 
 <a id="sec-4-3-2"></a>
 
-### Capability Retention and Cross-Task Transfer
+#### Capability Retention and Cross-Task Transfer
 
 - Towards Human-like Physical Intelligence: Lifelong Vision-Language-Action Learning for Robotic Manipulation [[arXiv2026]](https://arxiv.org/abs/2607.14852 "2026-07-16") <sup><a href="reference-index.md#ref-12">[12]</a></sup>
 

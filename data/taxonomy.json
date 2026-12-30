@@ -276,111 +276,117 @@
     ]
   },
   {
-    "title": "Policy Learning and Adaptation",
-    "source_section": "4.1",
+    "title": "Learning and Adaptation Policies",
+    "source_section": "4",
     "sections": [
       {
-        "title": "Policy Post-Training",
-        "source_section": "4.1.1",
-        "refs": [
-          149,
-          157,
-          153,
-          158,
-          152,
-          156,
-          155,
-          151,
-          154,
-          143,
-          147,
-          145,
-          146,
-          144,
-          148,
-          142,
-          252,
-          150,
-          9
+        "title": "Policy Learning and Adaptation",
+        "source_section": "4.1",
+        "sections": [
+          {
+            "title": "Policy Post-Training",
+            "source_section": "4.1.1",
+            "refs": [
+              149,
+              157,
+              153,
+              158,
+              152,
+              156,
+              155,
+              151,
+              154,
+              143,
+              147,
+              145,
+              146,
+              144,
+              148,
+              142,
+              252,
+              150,
+              9
+            ]
+          },
+          {
+            "title": "Test-Time Training and Adaptation",
+            "source_section": "4.1.2",
+            "refs": [
+              163,
+              164,
+              160,
+              162,
+              159
+            ]
+          }
         ]
       },
       {
-        "title": "Test-Time Training and Adaptation",
-        "source_section": "4.1.2",
-        "refs": [
-          163,
-          164,
-          160,
-          162,
-          159
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Memory, Skill, and Program Learning",
-    "source_section": "4.2",
-    "sections": [
-      {
-        "title": "Experience Memory and Knowledge Consolidation",
-        "source_section": "4.2.1",
-        "refs": [
-          8,
-          168,
-          166,
-          167,
-          165
-        ]
-      },
-      {
-        "title": "Skill Acquisition and Program Learning",
-        "source_section": "4.2.2",
-        "refs": [
-          175,
-          177,
-          178,
-          172,
-          169,
-          170,
-          176,
-          173,
-          81,
-          174,
-          80
-        ]
-      }
-    ]
-  },
-  {
-    "title": "Continual and Lifelong Robot Learning",
-    "source_section": "4.3",
-    "sections": [
-      {
-        "title": "Continual Reinforcement Learning",
-        "source_section": "4.3.1",
-        "refs": [
-          180,
-          10,
-          179
+        "title": "Memory, Skill, and Program Learning",
+        "source_section": "4.2",
+        "sections": [
+          {
+            "title": "Experience Memory and Knowledge Consolidation",
+            "source_section": "4.2.1",
+            "refs": [
+              8,
+              168,
+              166,
+              167,
+              165
+            ]
+          },
+          {
+            "title": "Skill Acquisition and Program Learning",
+            "source_section": "4.2.2",
+            "refs": [
+              175,
+              177,
+              178,
+              172,
+              169,
+              170,
+              176,
+              173,
+              81,
+              174,
+              80
+            ]
+          }
         ]
       },
       {
-        "title": "Capability Retention and Cross-Task Transfer",
-        "source_section": "4.3.2",
-        "refs": [
-          11,
-          184,
-          183,
-          182,
-          18,
-          181,
-          188,
-          187,
-          185,
-          190,
-          186,
-          189,
-          191
+        "title": "Continual and Lifelong Robot Learning",
+        "source_section": "4.3",
+        "sections": [
+          {
+            "title": "Continual Reinforcement Learning",
+            "source_section": "4.3.1",
+            "refs": [
+              180,
+              10,
+              179
+            ]
+          },
+          {
+            "title": "Capability Retention and Cross-Task Transfer",
+            "source_section": "4.3.2",
+            "refs": [
+              11,
+              184,
+              183,
+              182,
+              18,
+              181,
+              188,
+              187,
+              185,
+              190,
+              186,
+              189,
+              191
+            ]
+          }
         ]
       }
     ]

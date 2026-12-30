@@ -1,11 +1,12 @@
-> [!IMPORTANT]
-> 🌟 **OpenSpace Lab** · [Survey](./docs/survey.pdf) · [Paper Collection](./papers.md) · [Reference Index](./reference-index.md)
-
 <a id="top"></a>
 
-# OpenSpace Lab · Agentic Embodied AI
+<h1 align="center">Agentic Embodied AI</h1>
 
-> [**Agentic Embodied AI: Towards Recursive Self-Improvement of Physical Intelligence**](./docs/survey.pdf)
+<h3 align="center">Towards Recursive Self-Improvement of Physical Intelligence</h3>
+
+<p align="center"><strong>OpenSpace Lab</strong></p>
+
+<p align="center"><a href="docs/survey.pdf">Paper</a> &nbsp;·&nbsp; <a href="papers.md">Paper Collection</a> &nbsp;·&nbsp; <a href="reference-index.md">Reference Index</a></p>
 
 ## Table of Contents
 
@@ -14,24 +15,22 @@
 - [Workshops and Talks](#workshops-and-talks)
 - [Paper Collection](#paper-collection)
 - [Benchmarks and Datasets](#benchmarks-and-datasets)
-- [Competitions / Challenges](#competitions--challenges)
-- [Contributing](#contributing)
 - [License](#license)
 - [Contact](#contact)
 
 ## At a Glance
 
-Our survey reviews how robots plan and execute manipulation tasks, collect experience, and learn from interaction. It covers embodied models and architectures, agentic data engines, learning and adaptation, and recursive self-improvement (RSI).
+### Figure 1. A Framework for Agentic Robotic Manipulation <sup>[PDF](docs/overview.pdf)</sup>
 
-The framework distinguishes persistent changes in robot capabilities from changes in learning mechanisms. The key question for RSI is whether a revised mechanism improves learning in subsequent cycles under comparable conditions.
+How does a robot learn from the tasks it performs? Execution feedback reveals gaps in the robot’s capabilities. Agents can use this feedback to generate simulation tasks and select training data. Learning from these experiences can improve skills and policies. Recursive self-improvement goes one step further by revising the procedures that guide future learning.
 
-<br/>
+[![Figure 1. Survey framework for agentic robotic manipulation](assets/overview.png)](docs/overview.pdf)
 
-[![Overview of agentic embodied AI: models and architectures, data engines, learning and adaptation, and recursive self-improvement](assets/overview.png)](./docs/overview.pdf)
+### Figure 2. Technical Roadmap <sup>[PDF](docs/roadmap.pdf)</sup>
 
-<br/>
+The roadmap traces two lines of research in robotic manipulation. Vision–language–action models (VLAs) translate observations and instructions into actions. World–action models (WAMs) also predict how the environment will respond. Reading from left to right, the figure shows how agents use these capabilities to plan tasks, monitor execution, and learn from feedback.
 
-[![Technical roadmap of VLA, WAM, agentic architectures, and pathways toward robotic RSI](assets/roadmap.png)](./docs/roadmap.pdf)
+[![Figure 2. Technical roadmap of VLAs, WAMs, and agentic architectures](assets/roadmap.png)](docs/roadmap.pdf)
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
@@ -113,21 +112,22 @@ The framework distinguishes persistent changes in robot capabilities from change
   - [Scene Generation](papers.md#sec-3-2)
   - [Task Generation](papers.md#sec-3-3)
   - [Environment Generation](papers.md#sec-3-4)
-- [Policy Learning and Adaptation](papers.md#sec-4-1)
-  - [Policy Post-Training](papers.md#sec-4-1-1)
-  - [Test-Time Training and Adaptation](papers.md#sec-4-1-2)
-- [Memory, Skill, and Program Learning](papers.md#sec-4-2)
-  - [Experience Memory and Knowledge Consolidation](papers.md#sec-4-2-1)
-  - [Skill Acquisition and Program Learning](papers.md#sec-4-2-2)
-- [Continual and Lifelong Robot Learning](papers.md#sec-4-3)
-  - [Continual Reinforcement Learning](papers.md#sec-4-3-1)
-  - [Capability Retention and Cross-Task Transfer](papers.md#sec-4-3-2)
+- [Learning and Adaptation Policies](papers.md#sec-4)
+  - [Policy Learning and Adaptation](papers.md#sec-4-1)
+    - [Policy Post-Training](papers.md#sec-4-1-1)
+    - [Test-Time Training and Adaptation](papers.md#sec-4-1-2)
+  - [Memory, Skill, and Program Learning](papers.md#sec-4-2)
+    - [Experience Memory and Knowledge Consolidation](papers.md#sec-4-2-1)
+    - [Skill Acquisition and Program Learning](papers.md#sec-4-2-2)
+  - [Continual and Lifelong Robot Learning](papers.md#sec-4-3)
+    - [Continual Reinforcement Learning](papers.md#sec-4-3-1)
+    - [Capability Retention and Cross-Task Transfer](papers.md#sec-4-3-2)
 - [Toward Recursive Self-Improvement](robotic-self-improvement.md)
   - [A Unified Framework for Self-Improvement](robotic-self-improvement.md#sec-5-1)
   - [Evolution of Embodied Capabilities](robotic-self-improvement.md#sec-5-2)
   - [Evolution of Learning Experience](robotic-self-improvement.md#sec-5-3)
   - [Evolution of Improvement Mechanisms](robotic-self-improvement.md#sec-5-4)
-- [Benchmarks and Evaluation Protocols](papers.md#sec-6-1)
+- [Benchmarks](papers.md#sec-6-1)
   - [Manipulation Capabilities](papers.md#sec-6-1-1)
   - [Generalization and Robustness](papers.md#sec-6-1-2)
   - [Agentic Execution and Recovery](papers.md#sec-6-1-3)
@@ -182,27 +182,6 @@ The framework distinguishes persistent changes in robot capabilities from change
 - [RoboMIND](https://huggingface.co/datasets/x-humanoid-robomind/RoboMIND), multi-embodiment robot manipulation data
 
 </details>
-
-<br/>
-
-**Evaluation Protocols**
-
-[Section VI of the survey](./docs/survey.pdf#page=12) covers task success, failure recovery, skill retention, and transfer. Evaluating RSI requires comparing the original and revised learning procedures under matched interaction and computation budgets.
-
-<p align="right">(<a href="#top">back to top</a>)</p>
-
-## Competitions / Challenges
-
-- [BEHAVIOR Challenge 2026](https://behavior.stanford.edu/challenge/index.html), long-horizon household manipulation
-- [CVPR 2026 RoboTwin Track Leaderboard](https://huggingface.co/spaces/open-gigaai/CVPR-2026-RoboTwin-Track-LeaderBoard), bimanual manipulation
-- [BEHAVIOR Challenge 2025](https://behavior.stanford.edu/challenge/archive/2025/call_for_participation.html), NeurIPS 2025
-- [SAPIEN Manipulation Skill Challenge 2021](https://sapien.ucsd.edu/challenges/maniskill/2021/), the original ManiSkill challenge
-
-<p align="right">(<a href="#top">back to top</a>)</p>
-
-## Contributing
-
-See the [contribution guidelines](./CONTRIBUTING.md) to suggest papers, add resources, or report corrections.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 

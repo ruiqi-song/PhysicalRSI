@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="7b22c8d3-e3bb-437c-90bc-efabb3fae14e" name="Changes" comment="update version-2026-12-30 v1" />
+    <list default="true" id="7b22c8d3-e3bb-437c-90bc-efabb3fae14e" name="Changes" comment="update version-2026-12-30 v2">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/taxonomy.json" beforeDir="false" afterPath="$PROJECT_DIR$/data/taxonomy.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/papers.md" beforeDir="false" afterPath="$PROJECT_DIR$/papers.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/build_catalog.py" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/build_catalog.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -49,7 +55,7 @@
       <updated>1796889901991</updated>
       <workItem from="1796889903412" duration="3944000" />
       <workItem from="1797820285212" duration="2226000" />
-      <workItem from="1798624760009" duration="603000" />
+      <workItem from="1798624760009" duration="1245000" />
     </task>
     <task id="LOCAL-00001" summary="update version-0">
       <created>1796894276187</created>
@@ -100,7 +106,14 @@
       <option name="project" value="LOCAL" />
       <updated>1798624903668</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="update version-2026-12-30 v2">
+      <created>1798625396565</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1798625396565</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -122,6 +135,7 @@
     <MESSAGE value="update version-0.2" />
     <MESSAGE value="update version-2026-12-30" />
     <MESSAGE value="update version-2026-12-30 v1" />
-    <option name="LAST_COMMIT_MESSAGE" value="update version-2026-12-30 v1" />
+    <MESSAGE value="update version-2026-12-30 v2" />
+    <option name="LAST_COMMIT_MESSAGE" value="update version-2026-12-30 v2" />
   </component>
 </project>
