@@ -2,7 +2,7 @@
 
 <h1 align="center">Agentic Embodied AI</h1>
 
-<h3 align="center">Towards Recursive Self-Improvement of Physical Intelligence</h3>
+<h1 align="center">Towards Recursive Self-Improvement of Physical Intelligence</h1>
 
 <p align="center"><strong>OpenSpace Lab</strong></p>
 
