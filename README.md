@@ -193,6 +193,6 @@ The repository's curation files and supporting scripts are released under the [M
 
 ## Contact
 
-**OpenSpace Lab** · [ruiqi.song@ia.ac.cn](mailto:ruiqi.song@ia.ac.cn)
+**Ruiqi Song** · [ruiqi.song@ia.ac.cn](mailto:ruiqi.song@ia.ac.cn)
 
 <p align="right">(<a href="#top">back to top</a>)</p>
