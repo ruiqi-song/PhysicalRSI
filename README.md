@@ -194,6 +194,6 @@ The repository's curation files and supporting scripts are released under the [M
 
 ## Contact
 
-**Ruiqi Song** · [ruiqi.song@ia.ac.cn](mailto:ruiqi.song@ia.ac.cn)
+**Email:** · [ruiqi.song@ia.ac.cn](mailto:ruiqi.song@ia.ac.cn)
 
 <p align="right">(<a href="#top">back to top</a>)</p>
