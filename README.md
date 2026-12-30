@@ -1,11 +1,11 @@
 > [!IMPORTANT]
-> 🌟 **OpenSpace Lab** · Explore our [paper collection](./papers.md) and help grow the open resources for agentic embodied AI!
+> 🌟 **OpenSpace Lab** · [Survey](./docs/survey.pdf) · [Paper Collection](./papers.md) · [Reference Index](./reference-index.md)
 
 <a id="top"></a>
 
 # OpenSpace Lab · Agentic Embodied AI
 
-> **A research resource for agentic robotic manipulation and physical self-improvement.** We collect research papers, open-source projects, learning materials, benchmarks, datasets, workshops, and challenges.
+> [**Agentic Embodied AI: Towards Recursive Self-Improvement of Physical Intelligence**](./docs/survey.pdf)
 
 ## Table of Contents
 
@@ -21,26 +21,17 @@
 
 ## At a Glance
 
-Foundation models increasingly connect task-level reasoning with robot action generation, physical prediction, and learning from interaction. Reliable manipulation requires coordinating these capabilities through task-state tracking, execution feedback, memory, and recovery. Our survey reviews agentic robotic manipulation across fixed-base and mobile settings, covering embodied models and architectures, agentic data engines, learning and adaptation, and pathways toward recursive self-improvement (RSI).
+Our survey reviews how robots plan and execute manipulation tasks, collect experience, and learn from interaction. It covers embodied models and architectures, agentic data engines, learning and adaptation, and recursive self-improvement (RSI).
 
-We distinguish adaptation during execution, persistent capability gains, and improvements to the mechanisms that govern subsequent learning. The survey also examines benchmarks and evaluation protocols, generalization and robustness, real-time control, computational efficiency, data quality, and capability retention.
-
-> [**Agentic Embodied AI: Towards Recursive Self-Improvement of Physical Intelligence**](./docs/survey.pdf)
+The framework distinguishes persistent changes in robot capabilities from changes in learning mechanisms. The key question for RSI is whether a revised mechanism improves learning in subsequent cycles under comparable conditions.
 
 <br/>
 
-![Overview of agentic embodied AI: models and architectures, data engines, learning and adaptation, and recursive self-improvement](assets/overview.png)
+[![Overview of agentic embodied AI: models and architectures, data engines, learning and adaptation, and recursive self-improvement](assets/overview.png)](./docs/overview.pdf)
 
 <br/>
 
-<details>
-<summary>Technical roadmap and representative benchmarks</summary>
-
-![Technical roadmap of VLA, WAM, agentic architectures, and pathways toward robotic RSI](assets/roadmap.png)
-
-</details>
-
-If you find useful related materials, please email us or open a pull request!
+[![Technical roadmap of VLA, WAM, agentic architectures, and pathways toward robotic RSI](assets/roadmap.png)](./docs/roadmap.pdf)
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
@@ -99,58 +90,56 @@ If you find useful related materials, please email us or open a pull request!
 
 ## Paper Collection
 
-We organize the literature by the survey's model, data, learning, self-improvement, evaluation, and future-direction themes. Please refer to [this page](./papers.md) for the full collection and the [survey paper](./docs/survey.pdf) for detailed discussions. The collection includes all **252 references** from the manuscript; section labels connect each topic to the corresponding discussion, and cross-topic entries provide multiple ways to find the same work.
+[All papers](./papers.md) · [Survey references (233)](./reference-index.md) · [Technical blogs, news and releases](./papers.md#online)
 
-<!-- PAPER-TOC:START -->
-- [Survey](./papers.md#survey)
-- [Vision-Language-Action Models](./papers.md#vision-language-action-models)
-  - [Action Tokenization and Autoregressive Modeling](./papers.md#action-tokenization-and-autoregressive-modeling)
-  - [Diffusion and Flow-Based Action Modeling](./papers.md#diffusion-and-flow-based-action-modeling)
-  - [Latent Action Learning and Transfer](./papers.md#latent-action-learning-and-transfer)
-  - [Reasoning-Augmented Action Modeling](./papers.md#reasoning-augmented-action-modeling)
-- [World Action Models](./papers.md#world-action-models)
-  - [Predictive Representation Learning for Control](./papers.md#predictive-representation-learning-for-control)
-  - [Joint World-Action Modeling](./papers.md#joint-world-action-modeling)
-  - [Efficient World-Action Inference](./papers.md#efficient-world-action-inference)
-  - [Model-Based Planning and Action Evaluation](./papers.md#model-based-planning-and-action-evaluation)
-- [Agentic Models and Architectures](./papers.md#agentic-models-and-architectures)
-  - [Integrated Reasoning-Action Models](./papers.md#integrated-reasoning-action-models)
-  - [Agent Control via Robot Interfaces](./papers.md#agent-control-via-robot-interfaces)
-  - [Hierarchical Agent-Policy Architectures](./papers.md#hierarchical-agent-policy-architectures)
-  - [Shared Execution Mechanisms (Cross-Cutting)](./papers.md#shared-execution-mechanisms-cross-cutting)
-- [Agentic Data Engines](./papers.md#agentic-data-engines)
-  - [Asset Generation](./papers.md#asset-generation)
-  - [Scene Generation](./papers.md#scene-generation)
-  - [Task Generation](./papers.md#task-generation)
-  - [Environment Generation](./papers.md#environment-generation)
-- [Policy Learning and Adaptation](./papers.md#policy-learning-and-adaptation)
-  - [Policy Post-Training](./papers.md#policy-post-training)
-  - [Test-Time Training and Adaptation](./papers.md#test-time-training-and-adaptation)
-- [Memory, Skill, and Program Learning](./papers.md#memory-skill-and-program-learning)
-  - [Experience Memory and Knowledge Consolidation](./papers.md#experience-memory-and-knowledge-consolidation)
-  - [Skill Acquisition and Program Learning](./papers.md#skill-acquisition-and-program-learning)
-- [Continual and Lifelong Robot Learning](./papers.md#continual-and-lifelong-robot-learning)
-  - [Continual Reinforcement Learning](./papers.md#continual-reinforcement-learning)
-  - [Capability Retention and Cross-Task Transfer](./papers.md#capability-retention-and-cross-task-transfer)
-- [Toward Recursive Self-Improvement](./papers.md#toward-recursive-self-improvement)
-  - [Evolution of Skills, Policies, and Harnesses](./papers.md#evolution-of-skills-policies-and-harnesses)
-  - [Evolution of Training Experience](./papers.md#evolution-of-training-experience)
-  - [Evolution of Learning Mechanisms](./papers.md#evolution-of-learning-mechanisms)
-- [Evaluation and Benchmarks](./papers.md#evaluation-and-benchmarks)
-  - [Manipulation Capabilities](./papers.md#manipulation-capabilities)
-  - [Generalization and Robustness](./papers.md#generalization-and-robustness)
-  - [Agentic Execution and Recovery](./papers.md#agentic-execution-and-recovery)
-  - [Continual Learning and Self-Improvement](./papers.md#continual-learning-and-self-improvement)
-- [Open Challenges and Future Directions](./papers.md#open-challenges-and-future-directions)
-  - [Open Challenges](./papers.md#open-challenges)
-  - [Future Directions](./papers.md#future-directions)
-<!-- PAPER-TOC:END -->
+- [Scope and Comparison with Existing Surveys](papers.md#sec-1-2)
+- [Vision–Language–Action Models](papers.md#sec-2-1)
+  - [Action Tokenization and Autoregressive Modeling](papers.md#sec-2-1-1)
+  - [Diffusion and Flow-Based Action Modeling](papers.md#sec-2-1-2)
+  - [Latent Action Learning and Transfer](papers.md#sec-2-1-3)
+  - [Reasoning-Augmented Action Modeling](papers.md#sec-2-1-4)
+- [World–Action Models](papers.md#sec-2-2)
+  - [Predictive Representation Learning for Control](papers.md#sec-2-2-1)
+  - [Joint World–Action Modeling](papers.md#sec-2-2-2)
+  - [Efficient World–Action Inference](papers.md#sec-2-2-3)
+  - [Model-Based Planning and Action Evaluation](papers.md#sec-2-2-4)
+- [Agentic Models and Architectures](agentic-architectures.md)
+  - [Integrated Reasoning–Action Models](agentic-architectures.md#sec-2-3-1)
+  - [Agent Control via Robot Interfaces](agentic-architectures.md#sec-2-3-2)
+  - [Hierarchical Agent–Policy Architectures](agentic-architectures.md#sec-2-3-3)
+  - [Shared Execution Mechanisms](agentic-architectures.md#sec-2-3-x)
+- [Agentic Data Engines for Embodied AI](papers.md#sec-3)
+  - [Asset Generation](papers.md#sec-3-1)
+  - [Scene Generation](papers.md#sec-3-2)
+  - [Task Generation](papers.md#sec-3-3)
+  - [Environment Generation](papers.md#sec-3-4)
+- [Policy Learning and Adaptation](papers.md#sec-4-1)
+  - [Policy Post-Training](papers.md#sec-4-1-1)
+  - [Test-Time Training and Adaptation](papers.md#sec-4-1-2)
+- [Memory, Skill, and Program Learning](papers.md#sec-4-2)
+  - [Experience Memory and Knowledge Consolidation](papers.md#sec-4-2-1)
+  - [Skill Acquisition and Program Learning](papers.md#sec-4-2-2)
+- [Continual and Lifelong Robot Learning](papers.md#sec-4-3)
+  - [Continual Reinforcement Learning](papers.md#sec-4-3-1)
+  - [Capability Retention and Cross-Task Transfer](papers.md#sec-4-3-2)
+- [Toward Recursive Self-Improvement](robotic-self-improvement.md)
+  - [A Unified Framework for Self-Improvement](robotic-self-improvement.md#sec-5-1)
+  - [Evolution of Embodied Capabilities](robotic-self-improvement.md#sec-5-2)
+  - [Evolution of Learning Experience](robotic-self-improvement.md#sec-5-3)
+  - [Evolution of Improvement Mechanisms](robotic-self-improvement.md#sec-5-4)
+- [Benchmarks and Evaluation Protocols](papers.md#sec-6-1)
+  - [Manipulation Capabilities](papers.md#sec-6-1-1)
+  - [Generalization and Robustness](papers.md#sec-6-1-2)
+  - [Agentic Execution and Recovery](papers.md#sec-6-1-3)
+  - [Continual Learning and Self-Improvement](papers.md#sec-6-1-4)
+- [Open Challenges and Future Directions](papers.md#sec-6-2)
+  - [Open Challenges](papers.md#sec-6-2-1)
+  - [Future Directions](papers.md#sec-6-2-2)
+- [Technical Blogs, News & Project Releases](papers.md#online)
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
 ## Benchmarks and Datasets
-
-> Evaluate task completion, execution reliability, generalization, and the cost of improvement. For self-improvement, distinguish gains in robot capabilities from improvements in subsequent learning.
 
 **Manipulation and Long-Horizon Control**
 
@@ -198,7 +187,7 @@ We organize the literature by the survey's model, data, learning, self-improveme
 
 **Evaluation Protocols**
 
-Report held-out task performance, first-attempt and recovery-assisted success, subgoal completion, execution time, and human interventions. Continual learning requires retention and transfer tests. Assess proposed learning-mechanism revisions in separate subsequent learning cycles, starting from matched policies and skill libraries under matched interaction and computation budgets, with independent outcome checks. See Section 6 of the [survey](./docs/survey.pdf).
+[Section VI of the survey](./docs/survey.pdf#page=12) covers task success, failure recovery, skill retention, and transfer. Evaluating RSI requires comparing the original and revised learning procedures under matched interaction and computation budgets.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
@@ -213,7 +202,7 @@ Report held-out task performance, first-attempt and recovery-assisted success, s
 
 ## Contributing
 
-We welcome contributions of relevant papers, official implementations, datasets, benchmarks, talks, and corrections. Please read the [contributing guide](./CONTRIBUTING.md) before opening a pull request.
+See the [contribution guidelines](./CONTRIBUTING.md) to suggest papers, add resources, or report corrections.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
@@ -225,8 +214,6 @@ The repository's curation files and supporting scripts are released under the [M
 
 ## Contact
 
-**OpenSpace Lab** maintains this resource collection. Contact: [ruiqi.song@ia.ac.cn](mailto:ruiqi.song@ia.ac.cn).
-
-For paper suggestions, resource updates, or corrections, please open an issue or pull request in this repository.
+**OpenSpace Lab** · [ruiqi.song@ia.ac.cn](mailto:ruiqi.song@ia.ac.cn)
 
 <p align="right">(<a href="#top">back to top</a>)</p>

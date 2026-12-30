@@ -1,570 +1,554 @@
 [
   {
-    "title": "Survey",
-    "intro": "Survey and perspective resources grounding the discussion of recursive self-improvement. See Section 5 of the survey.",
-    "refs": [
-      192,
-      193
-    ],
-    "source_section": "5 (introductory discussion)"
+    "title": "Scope and Comparison with Existing Surveys",
+    "source_section": "1.2",
+    "sections": [
+      {
+        "title": "Scope and Comparison with Existing Surveys",
+        "source_section": "1.2",
+        "refs": [
+          257,
+          253,
+          255,
+          254,
+          193,
+          256
+        ]
+      }
+    ]
   },
   {
-    "title": "Vision-Language-Action Models",
-    "intro": "Instruction-conditioned action generation through tokenization, generative action modeling, latent actions, and intermediate reasoning. See Section 2.1 of the survey.",
+    "title": "Vision–Language–Action Models",
+    "source_section": "2.1",
     "sections": [
       {
         "title": "Action Tokenization and Autoregressive Modeling",
+        "source_section": "2.1.1",
         "refs": [
-          1,
-          2,
-          23,
-          24,
-          25,
           26,
-          27
-        ],
-        "source_section": "2.1.1"
+          25,
+          27,
+          24,
+          2,
+          1,
+          23
+        ]
       },
       {
         "title": "Diffusion and Flow-Based Action Modeling",
+        "source_section": "2.1.2",
         "refs": [
-          19,
-          28,
-          29,
-          30,
-          31,
-          32,
-          33,
-          34,
-          35,
           36,
-          37,
           38,
+          31,
+          35,
+          34,
+          40,
           39,
-          40
-        ],
-        "source_section": "2.1.2"
+          37,
+          33,
+          32,
+          19,
+          30,
+          28,
+          29
+        ]
       },
       {
         "title": "Latent Action Learning and Transfer",
+        "source_section": "2.1.3",
         "refs": [
-          41,
+          45,
+          44,
           42,
           43,
-          44,
-          45
-        ],
-        "source_section": "2.1.3"
+          41
+        ]
       },
       {
         "title": "Reasoning-Augmented Action Modeling",
+        "source_section": "2.1.4",
         "refs": [
           26,
-          46,
-          47,
-          48,
-          49,
+          51,
           50,
-          51
-        ],
-        "source_section": "2.1.4"
+          47,
+          49,
+          46,
+          48
+        ]
       }
-    ],
-    "source_section": "2.1"
+    ]
   },
   {
-    "title": "World Action Models",
-    "intro": "Predictive representations, joint world-action generation, efficient inference, and the use of predicted outcomes for action selection. See Section 2.2.",
+    "title": "World–Action Models",
+    "source_section": "2.2",
     "sections": [
       {
         "title": "Predictive Representation Learning for Control",
+        "source_section": "2.2.1",
         "refs": [
-          52,
-          53,
+          55,
           54,
-          55
-        ],
-        "source_section": "2.2.1"
+          53,
+          52
+        ]
       },
       {
-        "title": "Joint World-Action Modeling",
+        "title": "Joint World–Action Modeling",
+        "source_section": "2.2.2",
         "refs": [
-          3,
-          56,
-          57,
           58,
-          59,
-          60,
           61,
-          62,
           63,
-          64
-        ],
-        "source_section": "2.2.2"
+          64,
+          62,
+          3,
+          60,
+          59,
+          56,
+          57
+        ]
       },
       {
-        "title": "Efficient World-Action Inference",
+        "title": "Efficient World–Action Inference",
+        "source_section": "2.2.3",
         "refs": [
-          20,
-          65,
-          66,
+          71,
           67,
-          68,
-          69,
           70,
-          71
-        ],
-        "source_section": "2.2.3"
+          69,
+          68,
+          66,
+          65,
+          20
+        ]
       },
       {
         "title": "Model-Based Planning and Action Evaluation",
+        "source_section": "2.2.4",
         "refs": [
-          4,
-          21,
-          72,
+          74,
           73,
-          74
-        ],
-        "source_section": "2.2.4"
+          4,
+          72,
+          21
+        ]
       }
-    ],
-    "source_section": "2.2"
+    ]
   },
   {
     "title": "Agentic Models and Architectures",
-    "intro": "Integrated reasoning-action models, control through robot interfaces, and hierarchical coordination of callable policies. See Section 2.3.",
+    "source_section": "2.3",
     "sections": [
       {
-        "title": "Integrated Reasoning-Action Models",
+        "title": "Integrated Reasoning–Action Models",
+        "source_section": "2.3.1",
         "refs": [
-          75,
+          78,
+          79,
           76,
           77,
-          78,
-          79
-        ],
-        "source_section": "2.3.1"
+          75
+        ]
       },
       {
         "title": "Agent Control via Robot Interfaces",
+        "source_section": "2.3.2",
         "refs": [
-          80,
-          81,
           82,
+          92,
           83,
-          84,
-          85,
-          86,
-          87,
-          88,
+          91,
           89,
           90,
-          91,
-          92
-        ],
-        "source_section": "2.3.2"
+          87,
+          88,
+          81,
+          86,
+          85,
+          84,
+          80
+        ]
       },
       {
-        "title": "Hierarchical Agent-Policy Architectures",
+        "title": "Hierarchical Agent–Policy Architectures",
+        "source_section": "2.3.3",
         "refs": [
-          5,
-          6,
-          7,
-          22,
-          47,
-          93,
-          94,
-          95,
-          96,
-          97,
-          98,
-          99,
-          100,
-          101,
-          102,
           103,
+          97,
+          102,
+          101,
           104,
-          105,
-          106,
-          107,
+          22,
+          7,
+          95,
+          111,
+          99,
+          47,
+          98,
+          100,
+          93,
+          96,
           108,
+          107,
           109,
           110,
-          111
-        ],
-        "source_section": "2.3.3"
+          105,
+          106,
+          6,
+          5
+        ]
       },
       {
-        "title": "Shared Execution Mechanisms (Cross-Cutting)",
+        "title": "Shared Execution Mechanisms",
+        "source_section": "2.3.x",
         "refs": [
-          7,
-          8,
-          22,
-          103,
           112,
+          116,
           113,
           114,
           115,
-          116,
           117
-        ],
-        "source_section": "2.3 (closing discussion)",
-        "cross_topic_refs": [
-          7,
-          8,
-          22,
-          103
-        ],
-        "intro": "Cross-cutting mechanisms shared by the three architectural patterns: task-state maintenance, information acquisition, bounded policy calls, asynchronous coordination, outcome verification, and recovery. Related works from other sections are included for navigation."
+        ]
       }
-    ],
-    "source_section": "2.3"
+    ]
   },
   {
-    "title": "Agentic Data Engines",
-    "intro": "Agentic construction and validation of assets, scenes, tasks, and executable environments for robot learning. See Section 3.",
+    "title": "Agentic Data Engines for Embodied AI",
+    "source_section": "3",
     "sections": [
       {
         "title": "Asset Generation",
+        "source_section": "3.1",
         "refs": [
-          118,
-          119,
-          120,
-          121,
+          125,
           122,
           123,
-          124,
-          125,
+          127,
           126,
-          127
-        ],
-        "source_section": "3.1"
+          121,
+          119,
+          118,
+          124,
+          120
+        ]
       },
       {
         "title": "Scene Generation",
+        "source_section": "3.2",
         "refs": [
-          12,
-          16,
-          128,
-          129,
-          130,
-          131,
-          132,
-          133,
           134,
           135,
-          136
-        ],
-        "source_section": "3.2"
+          136,
+          133,
+          131,
+          16,
+          130,
+          129,
+          132,
+          128,
+          12
+        ]
       },
       {
         "title": "Task Generation",
+        "source_section": "3.3",
         "refs": [
-          12,
-          17,
           135,
-          137,
+          139,
+          17,
           138,
-          139
-        ],
-        "source_section": "3.3"
+          12,
+          137
+        ]
       },
       {
         "title": "Environment Generation",
+        "source_section": "3.4",
         "refs": [
           127,
           136,
           140,
           141
-        ],
-        "source_section": "3.4"
+        ]
       }
-    ],
-    "source_section": "3"
+    ]
   },
   {
     "title": "Policy Learning and Adaptation",
-    "intro": "Policy refinement from collected experience and adaptation to conditions encountered during deployment. See Section 4.1.",
+    "source_section": "4.1",
     "sections": [
       {
         "title": "Policy Post-Training",
+        "source_section": "4.1.1",
         "refs": [
-          9,
-          13,
-          142,
+          149,
+          157,
+          153,
+          158,
+          152,
+          156,
+          155,
+          151,
+          154,
           143,
-          144,
+          147,
           145,
           146,
-          147,
+          144,
           148,
-          149,
+          142,
+          252,
           150,
-          151,
-          152,
-          153,
-          154,
-          155,
-          156,
-          157,
-          158,
-          252
-        ],
-        "source_section": "4.1.1",
-        "cross_topic_refs": [
-          252
+          9
         ]
       },
       {
         "title": "Test-Time Training and Adaptation",
+        "source_section": "4.1.2",
         "refs": [
-          159,
-          160,
-          161,
-          162,
           163,
-          164
-        ],
-        "source_section": "4.1.2"
+          164,
+          160,
+          162,
+          159
+        ]
       }
-    ],
-    "source_section": "4.1"
+    ]
   },
   {
     "title": "Memory, Skill, and Program Learning",
-    "intro": "Acquiring, refining, retaining, and reusing experience through memory, callable skills, and executable programs. See Section 4.2.",
+    "source_section": "4.2",
     "sections": [
       {
         "title": "Experience Memory and Knowledge Consolidation",
+        "source_section": "4.2.1",
         "refs": [
           8,
-          165,
+          168,
           166,
           167,
-          168
-        ],
-        "source_section": "4.2.1"
+          165
+        ]
       },
       {
         "title": "Skill Acquisition and Program Learning",
+        "source_section": "4.2.2",
         "refs": [
-          80,
-          81,
+          175,
+          177,
+          178,
+          172,
           169,
           170,
-          171,
-          172,
-          173,
-          174,
-          175,
           176,
-          177,
-          178
-        ],
-        "source_section": "4.2.2"
+          173,
+          81,
+          174,
+          80
+        ]
       }
-    ],
-    "source_section": "4.2"
+    ]
   },
   {
     "title": "Continual and Lifelong Robot Learning",
-    "intro": "Learning new behaviors while evaluating retention and transfer across tasks and robot embodiments. See Section 4.3.",
+    "source_section": "4.3",
     "sections": [
       {
         "title": "Continual Reinforcement Learning",
+        "source_section": "4.3.1",
         "refs": [
+          180,
           10,
-          179,
-          180
-        ],
-        "source_section": "4.3.1"
+          179
+        ]
       },
       {
         "title": "Capability Retention and Cross-Task Transfer",
+        "source_section": "4.3.2",
         "refs": [
           11,
+          184,
+          183,
+          182,
           18,
           181,
-          182,
-          183,
-          184,
-          185,
-          186,
-          187,
           188,
-          189,
+          187,
+          185,
           190,
+          186,
+          189,
           191
-        ],
-        "source_section": "4.3.2"
+        ]
       }
-    ],
-    "source_section": "4.3"
+    ]
   },
   {
     "title": "Toward Recursive Self-Improvement",
-    "intro": "We distinguish persistent capability updates, changes to training experience, and revisions to learning mechanisms. Evidence for RSI concerns whether retained mechanism revisions improve subsequent learning under matched budgets. See Section 5.",
+    "source_section": "5",
     "sections": [
       {
-        "title": "Evolution of Skills, Policies, and Harnesses",
+        "title": "A Unified Framework for Self-Improvement",
+        "source_section": "5.1",
         "refs": [
-          14,
-          194,
-          195,
-          196,
-          197,
-          198,
-          199,
-          200,
-          201,
-          210,
-          211,
-          212,
-          213,
-          214,
-          215
-        ],
-        "source_section": "5.1"
+          193,
+          192
+        ]
       },
       {
-        "title": "Evolution of Training Experience",
+        "title": "Evolution of Embodied Capabilities",
+        "source_section": "5.2",
         "refs": [
-          4,
-          141,
-          160,
-          161,
-          171,
-          202,
-          203,
-          204,
-          205,
-          216,
-          217,
+          199,
+          201,
+          200,
+          197,
+          213,
+          198,
+          215,
+          14,
+          214,
+          195,
+          211,
+          194,
+          210,
+          196
+        ]
+      },
+      {
+        "title": "Evolution of Learning Experience",
+        "source_section": "5.3",
+        "refs": [
+          224,
           218,
           219,
+          204,
+          203,
+          205,
+          202,
           220,
+          4,
+          160,
+          217,
+          141,
           221,
           222,
           223,
-          224
-        ],
-        "source_section": "5.2"
+          161,
+          216
+        ]
       },
       {
-        "title": "Evolution of Learning Mechanisms",
+        "title": "Evolution of Improvement Mechanisms",
+        "source_section": "5.4",
         "refs": [
-          8,
-          15,
-          68,
-          92,
-          206,
-          207,
-          208,
+          231,
+          234,
           209,
-          225,
-          226,
           227,
           228,
+          232,
           229,
           230,
-          231,
-          232,
+          92,
+          208,
+          207,
+          235,
+          206,
+          8,
+          68,
+          15,
           233,
-          234,
-          235
-        ],
-        "source_section": "5.3"
+          225
+        ]
       }
-    ],
-    "source_section": "5"
+    ]
   },
   {
-    "title": "Evaluation and Benchmarks",
-    "intro": "Benchmarks for manipulation, distribution shifts, agentic execution, recovery, continual learning, and the evaluation of improvement mechanisms. See Section 6.1.",
+    "title": "Benchmarks and Evaluation Protocols",
+    "source_section": "6.1",
     "sections": [
       {
         "title": "Manipulation Capabilities",
+        "source_section": "6.1.1",
         "refs": [
-          236,
+          240,
           237,
-          238,
           239,
-          240
-        ],
-        "source_section": "6.1.1"
+          238,
+          236
+        ]
       },
       {
         "title": "Generalization and Robustness",
+        "source_section": "6.1.2",
         "refs": [
-          241,
-          242,
           243,
+          246,
           244,
+          241,
           245,
-          246
-        ],
-        "source_section": "6.1.2"
+          242
+        ]
       },
       {
         "title": "Agentic Execution and Recovery",
+        "source_section": "6.1.3",
         "refs": [
+          250,
           81,
-          247,
-          248,
           249,
-          250
-        ],
-        "source_section": "6.1.3"
+          248,
+          247
+        ]
       },
       {
         "title": "Continual Learning and Self-Improvement",
+        "source_section": "6.1.4",
         "refs": [
           92,
-          228,
-          229,
-          230,
-          231,
-          232,
-          239,
           251
-        ],
-        "source_section": "6.1.4",
-        "cross_topic_refs": [
-          228,
-          229,
-          230,
-          231,
-          232,
-          239
         ]
       }
-    ],
-    "source_section": "6.1"
+    ]
   },
   {
     "title": "Open Challenges and Future Directions",
     "source_section": "6.2",
-    "intro": "The survey identifies four connected challenges and research directions: generalization, efficient control, sustained learning, and recursive self-improvement. See Section 6.2.",
     "sections": [
       {
         "title": "Open Challenges",
         "source_section": "6.2.1",
-        "intro": "- **Generalization and robustness:** maintain reliable perception, skill transitions, and outcome checks across unfamiliar objects, environments, contacts, and embodiments.\n- **Real-time control and computational efficiency:** coordinate reasoning, verification, recovery, and low-level control under latency and compute constraints.\n- **Data quality and continual learning:** obtain informative experience and reliable feedback while preserving prior skills.\n- **Recursive self-improvement:** attribute subsequent learning gains to inherited mechanism revisions through controlled, independent evaluation.",
         "refs": [
-          10,
+          22,
           11,
-          13,
-          22
+          10,
+          13
         ]
       },
       {
         "title": "Future Directions",
         "source_section": "6.2.2",
-        "intro": "- **Generalization and closed-loop control:** combine transferable skills with physical constraints, skill preconditions, outcome checks, and calibrated predictive uncertainty.\n- **Adaptive computation and asynchronous control:** use event-triggered observation and replanning, and interrupt outdated action plans.\n- **Autonomous data collection and continual learning:** target capability gaps, validate generated experience, and evaluate cross-robot transfer and retention.\n- **Recursive self-improvement:** retain validated revisions to experience selection, training strategies, and update rules, then test their effects in subsequent learning cycles.",
         "refs": [
-          12,
-          142,
           252
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Technical Blogs, News & Project Releases",
+    "source_section": "online",
+    "sections": [
+      {
+        "title": "Technical Blogs, News & Project Releases",
+        "source_section": "online",
+        "refs": [
+          212,
+          226,
+          171,
+          94
         ]
       }
     ]
