@@ -21,15 +21,17 @@
 
 ## At a Glance
 
-### A Framework for Agentic Robotic Manipulation <sup>[PDF](docs/overview.pdf)</sup>
+### A Unified Framework for Agentic Embodied AI <sup>[PDF](docs/overview.pdf)</sup>
 
-How does a robot learn from the tasks it performs? Execution feedback reveals gaps in the robot’s capabilities. Agents can use this feedback to generate simulation tasks and select training data. Learning from these experiences can improve skills and policies. Recursive self-improvement goes one step further by revising the procedures that guide future learning.
+Our survey presents a unified framework for agentic embodied AI in robotic manipulation, connecting embodied models and architectures, agentic data engines, learning and adaptation strategies, and recursive self-improvement (RSI). Within this framework, agentic execution connects reasoning with physical interaction, capability gaps guide experience generation and selection, and learning transforms interaction experience into persistent capabilities. We further explore the co-evolution of embodied capabilities, learning experience, and improvement mechanisms toward general physical intelligence.
 
 [![Figure 1. Survey framework for agentic robotic manipulation](assets/overview.png)](docs/overview.pdf)
 
 ### Technical Roadmap <sup>[PDF](docs/roadmap.pdf)</sup>
 
-The roadmap traces two lines of research in robotic manipulation. Vision–language–action models (VLAs) translate observations and instructions into actions. World–action models (WAMs) also predict how the environment will respond. Reading from left to right, the figure shows how agents use these capabilities to plan tasks, monitor execution, and learn from feedback.
+### Figure 2. Evolution of Embodied Models and Agentic Architectures
+
+The evolution of robotic manipulation follows two complementary research directions. Vision–language–action models (VLAs) progress from autoregressive and diffusion-based action generation to reinforcement learning and reasoning-guided control. In parallel, world–action models (WAMs) evolve from predictive representation learning to joint world–action modeling, efficient inference, and model-based planning. Agentic architectures integrate these capabilities through unified reasoning–action models, hierarchical agent–policy architectures, and direct agent control via robot interfaces. Beyond autonomous execution, research increasingly focuses on the co-evolution of embodied capabilities, learning experience, and improvement mechanisms toward robotic recursive self-improvement (RSI).
 
 [![Figure 2. Technical roadmap of VLAs, WAMs, and agentic architectures](assets/roadmap.png)](docs/roadmap.pdf)
 
