@@ -29,9 +29,7 @@ Our survey presents a unified framework for agentic embodied AI in robotic manip
 
 ### Technical Roadmap <sup>[PDF](docs/roadmap.pdf)</sup>
 
-### Figure 2. Evolution of Embodied Models and Agentic Architectures
-
-The evolution of robotic manipulation follows two complementary research directions. Vision–language–action models (VLAs) progress from autoregressive and diffusion-based action generation to reinforcement learning and reasoning-guided control. In parallel, world–action models (WAMs) evolve from predictive representation learning to joint world–action modeling, efficient inference, and model-based planning. Agentic architectures integrate these capabilities through unified reasoning–action models, hierarchical agent–policy architectures, and direct agent control via robot interfaces. Beyond autonomous execution, research increasingly focuses on the co-evolution of embodied capabilities, learning experience, and improvement mechanisms toward robotic recursive self-improvement (RSI).
+Vision–language–action models (VLAs) evolve from autoregressive and diffusion-based action generation toward reasoning-guided control, while world–action models (WAMs) extend predictive learning to joint world–action modeling and model-based planning. Agentic architectures integrate these capabilities through reasoning–action models, hierarchical architectures, and robot interfaces. Beyond autonomous execution, the co-evolution of embodied capabilities, learning experience, and improvement mechanisms provides a pathway toward robotic recursive self-improvement (RSI).
 
 [![Figure 2. Technical roadmap of VLAs, WAMs, and agentic architectures](assets/roadmap.png)](docs/roadmap.pdf)
 
