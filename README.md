@@ -5,7 +5,10 @@
   Towards Recursive Self-Improvement of Physical Intelligence
 </h2>
 
-<p align="center"><strong>OpenSpace Lab</strong></p>
+[//]: # (<p align="center"><strong>OpenSpace Lab</strong></p>)
+<h2 align="center">
+  OpenSpace Lab
+</h2>
 
 <p align="center"><a href="docs/survey.pdf">Paper</a> &nbsp;·&nbsp; <a href="papers.md">Paper Collection</a> &nbsp;·&nbsp; <a href="reference-index.md">Reference Index</a></p>
 
