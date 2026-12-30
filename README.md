@@ -1,9 +1,9 @@
 <a id="top"></a>
 
-<h1 align="center">
+<h2 align="center">
   Agentic Embodied AI<br>
   Towards Recursive Self-Improvement of Physical Intelligence
-</h1>
+</h2>
 
 <p align="center"><strong>OpenSpace Lab</strong></p>
 
