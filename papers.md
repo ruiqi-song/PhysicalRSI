@@ -48,6 +48,7 @@
 - [Open Challenges and Future Directions](#sec-6-2)
   - [Open Challenges](#sec-6-2-1)
   - [Future Directions](#sec-6-2-2)
+  - [Discussion: From Robot-Use Agents to Physical RSI](#sec-6-3)
 - [Technical Blogs, News & Project Releases](#online)
 
 <a id="sec-1-2"></a>
@@ -795,6 +796,25 @@
 - AutoRT: Embodied Foundation Models for Large Scale Orchestration of Robotic Agents [[arXiv2024]](https://arxiv.org/abs/2401.12963 "2024-01-23")
 
 <p align="right">(<a href="#top">back to top</a>)</p>
+
+<a id="sec-6-3"></a>
+
+## Discussion: From Robot-Use Agents to Physical RSI
+
+- RUA-RSI: Robot-Use Agents That Build Worlds to Recursively Improve Themselves [[arXiv2026]](https://arxiv.org/abs/2612.43061 "2026-12-26") [[Code]](https://github.com/RUA-RSI/RUA-RSI) [![GitHub stars](https://img.shields.io/github/stars/RUA-RSI/RUA-RSI.svg?style=social&label=Star)](https://github.com/RUA-RSI/RUA-RSI) [[Project]](https://rua-rsi.github.io/)
+
+- RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents [[arXiv2026]](https://arxiv.org/abs/2612.37516 "2026-12-22") [[Code]](https://github.com/xwzhang221/RUA-Arena) [![GitHub stars](https://img.shields.io/github/stars/xwzhang221/RUA-Arena.svg?style=social&label=Star)](https://github.com/xwzhang221/RUA-Arena) [[Project]](https://xwzhang221.github.io/RUA-Arena/)
+
+- Scaling Unattended Evolution of Robot-Use Agents in the Real World (COHERE) [[arXiv2026]](https://arxiv.org/abs/2612.27471 "2026-12-16") [[Project]](https://hydrofoooil.github.io/COHERE/)
+
+- RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents [[arXiv2026]](https://arxiv.org/abs/2612.25287 "2026-12-15") [[Code]](https://github.com/RLinf/RUABench) [![GitHub stars](https://img.shields.io/github/stars/RLinf/RUABench.svg?style=social&label=Star)](https://github.com/RLinf/RUABench) [[Project]](https://ruabench.github.io/)
+
+- Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work [[arXiv2026]](https://arxiv.org/abs/2612.15352 "2026-12-09") [[Code]](https://github.com/tapeo-ai/robot-daily-exam) [![GitHub stars](https://img.shields.io/github/stars/tapeo-ai/robot-daily-exam.svg?style=social&label=Star)](https://github.com/tapeo-ai/robot-daily-exam) [[Project]](https://www.robot-daily-exam.com/)
+
+- Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents [[arXiv2026]](https://arxiv.org/abs/2612.13193 "2026-12-08") [[Project]](https://robota-ai.github.io/robota-rsi/)
+
+<p align="right">(<a href="#top">back to top</a>)</p>
+
 
 <a id="online"></a>
 

@@ -5,10 +5,7 @@
   Towards Recursive Self-Improvement of Physical Intelligence
 </h2>
 
-[//]: # (<p align="center"><strong>OpenSpace Lab</strong></p>)
-<h2 align="center">
-  OpenSpace Lab
-</h2>
+<p align="center"><strong>OpenSpace Lab</strong></p>
 
 <p align="center"><a href="docs/survey.pdf">Paper</a> &nbsp;·&nbsp; <a href="papers.md">Paper Collection</a> &nbsp;·&nbsp; <a href="reference-index.md">Reference Index</a></p>
 
@@ -139,6 +136,7 @@ Vision–language–action models (VLAs) evolve from autoregressive and diffusio
 - [Open Challenges and Future Directions](papers.md#sec-6-2)
   - [Open Challenges](papers.md#sec-6-2-1)
   - [Future Directions](papers.md#sec-6-2-2)
+  - [Discussion: From Robot-Use Agents to Physical RSI](papers.md#sec-6-3)
 - [Technical Blogs, News & Project Releases](papers.md#online)
 
 <p align="right">(<a href="#top">back to top</a>)</p>
